@@ -84,9 +84,6 @@ VITE_SUPABASE_ANON_KEY="your-anon-key"
 npm run dev
 ```
 
-5. **访问应用**
-
-打开浏览器访问 http://localhost:5173
 
 ## 📂 项目结构
 
@@ -187,7 +184,7 @@ npm run check
 项目已部署到 Vercel，可直接访问：
 
 - 主域名：https://traehuibenfk4w.vercel.app
-- 预览地址：https://traehuibenfk4w-ojmmfrkqr-carls-projects-df1195ad.vercel.app
+- 预览地址：https://huibendao-4hv6n7sbn-carls-projects-df1195ad.vercel.app
 
 ## 🚀 推送到 GitHub（首次）
 
@@ -198,9 +195,9 @@ git init
 git add .
 git commit -m "初始化项目：绘本岛"
 
-# 在 GitHub 上创建一个新仓库，假设地址为：
-# https://github.com/<your-name>/huiben
-git remote add origin https://github.com/<your-name>/huiben.git
+# 在 GitHub 上创建一个新仓库，实际地址：
+# https://github.com/hajicheng/huibendao
+git remote add origin https://github.com/hajicheng/huibendao.git
 git branch -M main
 git push -u origin main
 ```
@@ -210,6 +207,49 @@ git push -u origin main
 ```bash
 git add .
 git commit -m "更新README与部署信息"
+git push
+```
+
+### 远程地址维护
+
+如已存在 `origin`，更新为当前仓库地址：
+
+```bash
+git remote set-url origin https://github.com/hajicheng/huibendao.git
+```
+
+### 可选：使用 SSH（更稳定）
+
+```bash
+# 生成 SSH 密钥（按提示保存，默认路径即可）
+ssh-keygen -t ed25519 -C "你的邮箱"
+
+# 将公钥添加到 GitHub：Settings → SSH and GPG keys
+# 然后切换远程为 SSH
+git remote set-url origin git@github.com:hajicheng/huibendao.git
+
+# 推送
+git push -u origin main
+```
+
+### Windows 认证建议（HTTPS 推送）
+
+```bash
+# 启用凭据管理器，保存 GitHub 登录或 PAT
+git config --global credential.helper manager-core
+
+# 遇到登录框：用户名填 GitHub 用户名，密码填 Personal Access Token（含 repo 权限）
+```
+
+### 常用工作流速查
+
+```bash
+# 拉取最新变更
+git pull
+
+# 提交并推送
+git add .
+git commit -m "更新：README 与部署信息"
 git push
 ```
 
@@ -232,5 +272,4 @@ git push
 - [ ] 成就系统实现
 - [ ] 后端 API 对接
  - [x] 部署与上线
-
 
